@@ -1,0 +1,9 @@
+# Compiled / generated
+*.ex5
+*.ex4
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
